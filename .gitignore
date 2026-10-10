@@ -1,0 +1,20 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local document generation and visual QA artifacts.
+/.document_build/
+
+# Private source material and local application state.
+/data/internal/
+/data/private/
+/runtime/
+*.log
+Final FAO_Framework 22nd Sept .xlsx
+FAO_Framework_30.06.2026.xlsx
