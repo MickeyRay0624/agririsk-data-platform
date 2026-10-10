@@ -14,7 +14,16 @@ venv/
 # Private source material and local application state.
 /data/internal/
 /data/private/
+/data/public_raw/*
+!/data/public_raw/README.md
 /runtime/
 *.log
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+/build/
+/dist/
+/.coverage
+/htmlcov/
 Final FAO_Framework 22nd Sept .xlsx
 FAO_Framework_30.06.2026.xlsx

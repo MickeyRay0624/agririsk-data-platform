@@ -1,0 +1,25 @@
+name: Data source integration
+description: Propose a source adapter or verified data release.
+title: '[Data] '
+body:
+  - type: textarea
+    id: source
+    attributes:
+      label: Source and access
+      description: Publisher, exact URL, table/product code and access method.
+    validations:
+      required: true
+  - type: textarea
+    id: contract
+    attributes:
+      label: Data definitions
+      description: Geography, crop, period, units, coverage, missing flags and join keys.
+    validations:
+      required: true
+  - type: textarea
+    id: verification
+    attributes:
+      label: Validation and permitted reuse
+      description: Reconciliation checks, provenance, redistribution terms and limitations.
+    validations:
+      required: true

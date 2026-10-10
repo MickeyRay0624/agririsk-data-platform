@@ -1,0 +1,18 @@
+name: Product feature
+description: Propose a user workflow or application change.
+title: '[Feature] '
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: User need and desired behavior
+      description: Describe who needs this and the concrete task it supports.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Describe observable behavior and how to check it.
+    validations:
+      required: true

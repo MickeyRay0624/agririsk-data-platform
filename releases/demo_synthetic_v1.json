@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "release_id": "demo_synthetic_v1",
+  "evidence_kind": "SYNTHETIC",
+  "generated_at": "2026-10-10T00:00:00Z",
+  "transform_version": "synthetic_generator_v1",
+  "description": "Invented development fixture. All quantities are synthetic, not public data.",
+  "files": [
+    {
+      "path": "data/demo_synthetic/records.json",
+      "sha256": "f8c620ede53e5774f8ce39b80eb979af155ce971045bc4801c986b831238a826"
+    }
+  ]
+}
