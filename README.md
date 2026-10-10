@@ -97,4 +97,4 @@ The supplied FAO frameworks informed requirements and indicator definitions. Ori
 
 The detailed contracts, formulas, worked examples and verification criteria are in the technical specification.
 
-See [architecture](docs/ARCHITECTURE.md), [data contracts](docs/DATA_CONTRACTS.md), [development backlog](docs/BACKLOG.md), [contribution guide](CONTRIBUTING.md) and [source attribution](ATTRIBUTION.md).
+See [work allocation](docs/WORK_ALLOCATION.md), [architecture](docs/ARCHITECTURE.md), [data contracts](docs/DATA_CONTRACTS.md), [development backlog](docs/BACKLOG.md), [contribution guide](CONTRIBUTING.md) and [source attribution](ATTRIBUTION.md).
